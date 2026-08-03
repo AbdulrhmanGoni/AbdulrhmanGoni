@@ -8,16 +8,11 @@ I don’t believe in sticking to one language or technology forever,<br/>
 Driven by curiosity, I enjoy exploring and learning new tools, languages, ideas, and approaches.<br/>
 Always ready to adopt new tech stacks whenever the problems I am trying to solve require it.
 
-# 💻 Tech Stack:
-
-> [!IMPORTANT]
-> I don’t claim to have mastered everything I’m about to mention here. But I can
-> say that I’ve learned and used them enough to be able to confidently participate in projects 
-> involving them or any other related technologies that share similar fundamentals and concepts.
+## 💻 Tech Stack:
 
 ### **Back End**
 
-![Back End Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=nodejs,bun,deno,go,express,hono,nestjs,nginx&theme=dark)
+![Back End](https://go-skill-icons.vercel.app/api/icons?i=nodejs,bun,deno,go,express,hono,nestjs,nginx&theme=dark)
 
 ### **Databases**
 
@@ -25,7 +20,7 @@ Always ready to adopt new tech stacks whenever the problems I am trying to solve
 
 ### **Front End**
 
-![Front End Tech Stack](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,tailwind,svelte,vite,shadcn&theme=dark)
+![Front End](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,tailwind,svelte,vite,shadcn&theme=dark)
 
 ### **Other Tools & Technologies**
 
